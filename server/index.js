@@ -8,7 +8,7 @@ const config = require('./config');
 
 const PORT = config.PORT;
 const BASE_DOMAIN = config.BASE_DOMAIN;
-const CONTROL_HOST = `tunnel.${BASE_DOMAIN}`;
+const CONTROL_HOST = config.CONTROL_HOST;
 
 // ─── HTTP Server ──────────────────────────────────────────────────────────────
 // Handles two types of traffic:
