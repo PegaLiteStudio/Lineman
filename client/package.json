@@ -1,0 +1,16 @@
+{
+  "name": "lineman",
+  "version": "1.0.0",
+  "description": "Lineman — self-hosted ngrok-like tunnel CLI",
+  "bin": {
+    "lineman": "./bin/lineman.js"
+  },
+  "scripts": {
+    "start": "node bin/lineman.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0",
+    "ws": "^8.18.0"
+  }
+}

@@ -1,0 +1,6 @@
+/server/node_modules/
+/server/dist/
+/client/node_modules/
+/client/dist/
+.env
+.idea
