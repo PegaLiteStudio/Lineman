@@ -1,6 +1,6 @@
 /server/node_modules/
 /server/dist/
-/server/.env.example/
+/server/.env.example
 /client/node_modules/
 /client/dist/
 .env
