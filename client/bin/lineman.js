@@ -17,7 +17,7 @@ program
   .option('-p, --port <port>',      'Local port to tunnel (default: 3000)')
   .option('-s, --subdomain <name>', 'Subdomain to claim, e.g. demo → demo.dev.pegalite.com')
   .option('-t, --token <token>',    'Auth token (saved after first use)')
-  .option('-H, --host <host>',      'Tunnel server host', 'tunnel.dev.pegalite.com')
+  .option('-H, --host <host>',      'Tunnel server host', 'tunnel.pegalite.com')
   .action(async (opts) => {
     const savedConfig = loadConfig();
 
