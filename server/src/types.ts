@@ -1,5 +1,5 @@
 import { WebSocket } from 'ws';
-import { IncomingMessage, ServerResponse } from 'http';
+import {ServerResponse } from 'http';
 
 // ─── WebSocket message protocol ───────────────────────────────────────────────
 
